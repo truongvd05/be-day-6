@@ -1,6 +1,6 @@
 import userModel from "#models/user.model.js";
 import revokedTokenModel from "#models/revokedToken.model.js";
-import jwtService from "#service/jwtService.js";
+import jwtService from "#services/jwtService.js";
 import jwtconfig from "#config/jwt.js";
 import crypto from "crypto";
 

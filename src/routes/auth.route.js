@@ -1,7 +1,7 @@
 import express from "express";
 
 import authController from "#controllers/auth.controller.js";
-import authMeRequired from "#middlewares/authMeRequired.js";
+import authMeRequired from "#middlewares/authRequired.js";
 
 const authRouter = express.Router();
 
